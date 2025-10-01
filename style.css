@@ -1,0 +1,137 @@
+/* كيك الميلاد */
+#cake-container {
+    margin-top: 40px;
+    background: none;
+}
+.cake-layer {
+    box-shadow: 0 12px 36px #ffb6d5cc, 0 2px 12px #fff6;
+    border: 3px solid #fff;
+    border-bottom: 6px solid #ff69b4;
+    border-radius: 50% 50% 60% 60%/60% 60% 100% 100%;
+    background: radial-gradient(circle at 50% 40%, #fff0fa 0%, #ffb6d5 60%, #ff69b4 100%);
+    position: relative;
+    overflow: visible;
+}
+.cake-cream {
+    box-shadow: 0 2px 16px #ffe0f7cc, 0 1px 6px #fff8;
+    border: 2px solid #fff;
+    border-radius: 50% 50% 60% 60%/60% 60% 100% 100%;
+    background: radial-gradient(circle at 50% 40%, #fff 80%, #ffe0f7 100%);
+    position: relative;
+    z-index: 3;
+}
+.cake-layer::after {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 10px;
+    width: 60%;
+    height: 10px;
+    background: radial-gradient(circle, #fff6 60%, #ffb6d5 100%);
+    border-radius: 50%;
+    opacity: 0.7;
+}
+#cake-container .cake-cream::after {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 10px;
+    width: 60%;
+    height: 8px;
+    background: radial-gradient(circle, #fff 60%, #ffe0f7 100%);
+    border-radius: 50%;
+    opacity: 0.8;
+}
+#cake-container .cake-cream::before {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -8px;
+    width: 30%;
+    height: 10px;
+    background: radial-gradient(circle, #fff 80%, #ffe0f7 100%);
+    border-radius: 50%;
+    opacity: 0.7;
+}
+/* تزيين الكيكة بكرات ملونة */
+.cake-layer::before {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 20%;
+    top: 12px;
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle, #fff 60%, #ff69b4 100%);
+    border-radius: 50%;
+    box-shadow:
+        40px 0 #ffb6d5,
+        80px 0 #fff,
+        60px 10px #ff69b4,
+        100px 5px #fff0fa,
+        120px 0 #ffb6d5;
+    opacity: 0.7;
+}
+.cake-candle {
+    box-shadow: 0 0 8px #fff8, 0 0 2px #ff69b4;
+    border: 1px solid #ffb6d5;
+    background: repeating-linear-gradient(135deg, #fff, #fff 4px, #ff69b4 4px, #ff69b4 8px);
+}
+.candle-flame {
+    pointer-events: none;
+    filter: blur(0.5px);
+}
+#birthday-message {
+    font-family: 'Cairo', 'Tajawal', Arial, sans-serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #ff69b4, 0 0 16px #fff;
+}
+#fireworks-canvas {
+    pointer-events: none;
+    z-index: 0;
+}
+body {
+    background: #000;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-box {
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    padding: 40px 60px;
+    border-radius: 16px;
+    font-size: 2rem;
+    font-family: 'Tajawal', Arial, sans-serif;
+    text-align: center;
+    letter-spacing: 1px;
+    cursor: pointer;
+    user-select: none;
+    /* Neon effect */
+    box-shadow:
+        0 0 8px #fff,
+        0 0 16px #0ff,
+        0 0 32px #0ff,
+        0 0 64px #0ff,
+        0 0 128px #0ff;
+    border: 2px solid #0ff;
+    transition: box-shadow 0.3s;
+}
+.center-box:hover {
+    box-shadow:
+        0 0 16px #fff,
+        0 0 32px #0ff,
+        0 0 64px #0ff,
+        0 0 128px #0ff,
+        0 0 256px #0ff;
+}
